@@ -1,13 +1,13 @@
 # RescueNet
 
-RescueNet is an emergency incident reporting, dispatch, and response coordination platform consisting of a REST API backend, a web dashboard frontend, and an Expo mobile app.
+RescueNet is an emergency incident reporting, dispatch, and response coordination platform built with the **MERN stack** (MongoDB, Express, React, Node.js) using TypeScript, along with an Expo mobile app.
 
 ## Project Structure
 
 ```text
 RescueNet/
-├── backend/    # Node.js + Express + TypeScript + MongoDB (Mongoose) API
-├── frontend/   # React + TypeScript + Vite web application (with Leaflet maps)
+├── backend/    # MERN Backend (Node.js, Express, MongoDB/Mongoose, TypeScript)
+├── frontend/   # MERN Frontend (React, Vite, Leaflet, TypeScript)
 └── mobile/     # Expo + React Native + TypeScript mobile app
 ```
 
