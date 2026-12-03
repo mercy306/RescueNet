@@ -111,7 +111,7 @@ export const createIncident = async (req: AuthRequest, res: Response) => {
         });
     }
 };
-export const getIncidents = async (req: Request, res: Response) => {
+export const getIncidents = async (req: AuthRequest, res: Response) => {
     try {
         const filter =
             req.user?.role === "CITIZEN"
